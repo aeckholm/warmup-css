@@ -1,3 +1,7 @@
+html{
+    background-color:bisque
+}
+
 .semesters-list {
     list-style-type: none;
     color: hsl(0, 50%, 50%);
